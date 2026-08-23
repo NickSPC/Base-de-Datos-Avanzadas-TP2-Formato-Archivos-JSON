@@ -1,0 +1,15 @@
+{
+    "nombre": "Lucía Fernández",
+    "edad": 22,
+    "activo": true,
+    "promedio": 8.7,
+    "materiasCursadas": [
+        "Bases de Datos Avanzadas",
+        "Programación",
+        "Sistemas Operativos"
+    ],
+    "datosContacto": {
+        "email": "lucia.fernandez@example.com",
+        "telefono": null
+    }
+}

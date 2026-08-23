@@ -1,0 +1,17 @@
+{
+  "id": 101,
+  "titulo": "Interestelar",
+  "genero": "Ciencia ficción",
+  "resenas": [
+    {
+      "usuarioId": 501,
+      "comentario": "Excelente película",
+      "calificacion": 5
+    },
+    {
+      "usuarioId": 502,
+      "comentario": "Muy buena historia",
+      "calificacion": 4
+    }
+  ]
+}

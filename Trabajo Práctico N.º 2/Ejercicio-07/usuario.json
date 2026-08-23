@@ -1,0 +1,10 @@
+{
+  "id": 501,
+  "nombre": "Kevin González",
+  "email": "Kevin.gonzalez@gmail.com",
+  "direccion": {
+    "calle": "San Isidro 156",
+    "ciudad": "Mendoza",
+    "codigoPostal": "5575"
+  }
+}

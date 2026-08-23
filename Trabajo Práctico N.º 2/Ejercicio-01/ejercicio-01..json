@@ -1,0 +1,7 @@
+{
+  "nombre": "Carlos Ruiz",
+  "activo": true,
+  "puntaje": 8.5,
+  "tags": ["vip", "mayorista"],
+  "ultimaCompra": "2026-01-15"
+}

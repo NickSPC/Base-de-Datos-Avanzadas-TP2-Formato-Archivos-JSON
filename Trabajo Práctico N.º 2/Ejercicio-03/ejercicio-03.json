@@ -1,0 +1,26 @@
+{
+  "idPedido": 1001,
+  "cliente": {
+    "nombre": "Juan Pérez",
+    "email": "juan.perez@example.com"
+  },
+  "productos": [
+    {
+      "nombre": "Teclado mecánico",
+      "cantidad": 2,
+      "precioUnitario": 45000
+    },
+    {
+      "nombre": "Mouse inalámbrico",
+      "cantidad": 1,
+      "precioUnitario": 25000
+    }
+  ],
+  "direccionEnvio": {
+    "calle": "San Martín 123",
+    "ciudad": "Mendoza",
+    "codigoPostal": "5500"
+  },
+  "estado": "pendiente",
+  "total": 115000
+}

@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schema de Pedido",
+  "type": "object",
+  "required": [
+    "id",
+    "usuarioId",
+    "productos",
+    "direccionEnvio",
+    "estado",
+    "total"
+  ],
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "usuarioId": {
+      "type": "integer"
+    },
+    "productos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "productoId",
+          "nombre",
+          "cantidad",
+          "precioUnitario"
+        ],
+        "properties": {
+          "productoId": {
+            "type": "integer"
+          },
+          "nombre": {
+            "type": "string"
+          },
+          "cantidad": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "precioUnitario": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "direccionEnvio": {
+      "type": "object",
+      "required": [
+        "calle",
+        "ciudad",
+        "codigoPostal"
+      ],
+      "properties": {
+        "calle": {
+          "type": "string"
+        },
+        "ciudad": {
+          "type": "string"
+        },
+        "codigoPostal": {
+          "type": "string"
+        }
+      }
+    },
+    "estado": {
+      "type": "string",
+      "enum": [
+        "pendiente",
+        "pagado",
+        "enviado",
+        "entregado",
+        "cancelado"
+      ]
+    },
+    "total": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Esquema de Orden de Compra",
+  "type": "object",
+  "required": [
+    "idPedido",
+    "cliente",
+    "productos",
+    "direccionEnvio",
+    "estado",
+    "total"
+  ],
+  "properties": {
+    "idPedido": {
+      "type": "integer"
+    },
+    "cliente": {
+      "type": "object",
+      "required": [
+        "nombre",
+        "email"
+      ],
+      "properties": {
+        "nombre": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        }
+      }
+    },
+    "productos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "nombre",
+          "cantidad",
+          "precioUnitario"
+        ],
+        "properties": {
+          "nombre": {
+            "type": "string"
+          },
+          "cantidad": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "precioUnitario": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "direccionEnvio": {
+      "type": "object",
+      "required": [
+        "calle",
+        "ciudad",
+        "codigoPostal"
+      ],
+      "properties": {
+        "calle": {
+          "type": "string"
+        },
+        "ciudad": {
+          "type": "string"
+        },
+        "codigoPostal": {
+          "type": "string"
+        }
+      }
+    },
+    "estado": {
+      "type": "string",
+      "enum": [
+        "pendiente",
+        "pagado",
+        "enviado",
+        "entregado",
+        "cancelado"
+      ]
+    },
+    "total": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}
